@@ -8,7 +8,7 @@ This is a hackathon starter template with a universal devcontainer configuration
 
 ## Development Environment
 
-The project uses VS Code Dev Containers with the Microsoft Universal image (`mcr.microsoft.com/devcontainers/universal:2`).
+The project uses VS Code Dev Containers with the Microsoft Universal image (`mcr.microsoft.com/devcontainers/universal:6`).
 
 ### Supported Languages/Frameworks
 
