@@ -2,7 +2,7 @@ version: '3.8'
 
 services:
   app:
-    image: mcr.microsoft.com/devcontainers/universal:2
+    image: mcr.microsoft.com/devcontainers/universal:6
     volumes:
       - ../..:/workspaces:cached
     command: sleep infinity
